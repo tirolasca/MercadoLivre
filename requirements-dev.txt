@@ -1,5 +1,5 @@
 -r requirements.txt
 
 pytest>=9.2.0,<10
-fakeredis>=2.40.0,<3
+fakeredis>=2.41.0,<3
 mongomock>=4.3.0,<5
