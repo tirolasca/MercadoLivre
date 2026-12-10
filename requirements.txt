@@ -2,6 +2,6 @@
 # Só a CLI? Use: pip install -r requirements-cli.txt
 -r requirements-cli.txt
 
-streamlit>=1.67,<2   # interface web (a documentação recomenda fixar a versão principal)
+streamlit>=1.68.0,<2   # interface web (a documentação recomenda fixar a versão principal)
 plotly>=7.2.0,<8       # gráficos interativos do dashboard
 pyvis>=0.3.2,<0.4    # visualização interativa do grafo (Neo4j)
